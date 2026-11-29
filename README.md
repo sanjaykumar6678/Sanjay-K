@@ -66,7 +66,7 @@
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="About me illustration" width="100%" style="border-radius: 16px;">
+      <img src="![sanjay](https://github.com/sanjaykumar6678/sanjaykumar6678/blob/main/WhatsApp%20Image%202024-12-06%20at%2014.08.34_88c718bc.jpg)" alt="About me illustration" width="100%" style="border-radius: 16px;">
     </td>
   </tr>
 </table>
@@ -131,7 +131,6 @@
 </p>
 
 <br>
-
 <!-- ============================================================= -->
 <!--                     CONTRIBUTION SNAKE                        -->
 <!-- ============================================================= -->
@@ -140,9 +139,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[(https://github.com/sanjaykumar6678)]/[https://github.com/sanjaykumar6678]/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%">
   </picture>
 </p>
 
@@ -195,11 +194,11 @@
 <h2 align="center">💌 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/sanjayk0201/">
+  <a href="https://www.linkedin.com/in/sanjayk0201/">
     <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:[sanjay.analyst2025@gmail.com]">
     <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
